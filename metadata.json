@@ -1,0 +1,6 @@
+{
+  "name": "Malang Preloved",
+  "description": "Malang Preloved is a highly engaging, professional preloved e-commerce platform and merchant portal prioritizing eco-friendly circular economy. Features local preloved products, shopping cart, financial reporting, and interactive admin controls with secure logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
